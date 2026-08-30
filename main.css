@@ -1,0 +1,194 @@
+/* ==========================================================================
+   ALSHAL (الشال) - Main Design System & CSS Variables
+   Brand Identity: Premium Egyptian Footwear & Bags
+   ========================================================================== */
+
+:root {
+  /* Color Palette */
+  --color-primary: #111111;
+  --color-primary-light: #1c1c1c;
+  --color-primary-soft: #282828;
+  
+  --color-bg-light: #FAFAFA;
+  --color-bg-warm: #F6F4EE;
+  --color-bg-card: #FFFFFF;
+  --color-bg-card-alt: #F1EFE9;
+
+  --color-accent: #C5A880;
+  --color-accent-hover: #B5956A;
+  --color-accent-light: #F4EFE6;
+  --color-accent-gold: #D4B886;
+
+  --color-text-main: #111111;
+  --color-text-muted: #666666;
+  --color-text-subtle: #888888;
+  --color-text-light: #FAFAFA;
+  --color-text-light-muted: #A0A0A0;
+
+  --color-border: #E8E5DF;
+  --color-border-dark: #2A2A2A;
+  --color-shadow-subtle: rgba(17, 17, 17, 0.04);
+  --color-shadow-medium: rgba(17, 17, 17, 0.08);
+  --color-shadow-strong: rgba(17, 17, 17, 0.16);
+
+  /* Typography */
+  --font-arabic-heading: 'Cairo', 'Alexandria', -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-arabic-body: 'Cairo', sans-serif;
+  --font-latin: 'Outfit', sans-serif;
+
+  /* Spacing & Layout */
+  --header-height: 84px;
+  --container-max-width: 1380px;
+  --radius-xs: 4px;
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 20px;
+  --radius-pill: 9999px;
+
+  /* Transitions */
+  --transition-fast: 0.2s cubic-bezier(0.16, 1, 0.3, 1);
+  --transition-normal: 0.35s cubic-bezier(0.16, 1, 0.3, 1);
+  --transition-slow: 0.6s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+/* CSS Reset & Base */
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  font-size: 16px;
+  scroll-behavior: smooth;
+  -webkit-text-size-adjust: 100%;
+}
+
+body {
+  font-family: var(--font-arabic-body);
+  background-color: var(--color-bg-light);
+  color: var(--color-text-main);
+  line-height: 1.6;
+  direction: rtl;
+  text-align: right;
+  overflow-x: hidden;
+  font-weight: 400;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: var(--color-bg-warm);
+}
+::-webkit-scrollbar-thumb {
+  background: #C0BBB0;
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: var(--color-accent);
+}
+
+/* Base Headings & Links */
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font-arabic-heading);
+  font-weight: 700;
+  line-height: 1.25;
+  color: var(--color-text-main);
+  letter-spacing: -0.01em;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+  transition: color var(--transition-fast);
+}
+
+button, input, select, textarea {
+  font-family: inherit;
+  font-size: inherit;
+  outline: none;
+  border: none;
+  background: none;
+}
+
+button {
+  cursor: pointer;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+  object-fit: cover;
+}
+
+/* Layout Container */
+.container {
+  width: 100%;
+  max-width: var(--container-max-width);
+  margin-left: auto;
+  margin-right: auto;
+  padding-left: 24px;
+  padding-right: 24px;
+}
+
+@media (max-width: 768px) {
+  .container {
+    padding-left: 16px;
+    padding-right: 16px;
+  }
+}
+
+/* Utility Helpers */
+.text-center { text-align: center; }
+.text-right { text-align: right; }
+.text-left { text-align: left; }
+
+.font-latin { font-family: var(--font-latin); }
+.text-accent { color: var(--color-accent) !important; }
+.bg-warm { background-color: var(--color-bg-warm); }
+.bg-dark { background-color: var(--color-primary); color: var(--color-text-light); }
+
+/* Section Header Typography System */
+.section-header {
+  margin-bottom: 48px;
+  text-align: center;
+}
+
+.section-tag {
+  display: inline-block;
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: var(--color-accent);
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  margin-bottom: 8px;
+}
+
+.section-title {
+  font-size: 2.25rem;
+  font-weight: 800;
+  color: var(--color-primary);
+  margin-bottom: 12px;
+}
+
+.section-subtitle {
+  font-size: 1.05rem;
+  color: var(--color-text-muted);
+  max-width: 600px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+@media (max-width: 768px) {
+  .section-title {
+    font-size: 1.75rem;
+  }
+  .section-subtitle {
+    font-size: 0.95rem;
+  }
+}

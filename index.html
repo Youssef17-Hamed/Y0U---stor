@@ -1,0 +1,551 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>الشال | ALSHAL - خطوتك.. ستايلك</title>
+  <meta name="description" content="براند مصري راقي للأحذية والشنط. كوتشيات، أحذية، شباشب، شنط حريمي، شنط مدارس وشنط سفر مصممة لأعلى مستويات الراحة والستايل.">
+
+  <!-- Google Fonts: Cairo, Alexandria, Outfit -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Alexandria:wght@700;800;900&family=Cairo:wght@400;500;600;700;800;900&family=Outfit:wght@500;600;700;800&display=swap" rel="stylesheet">
+
+  <!-- CSS Stylesheets -->
+  <link rel="stylesheet" href="css/main.css">
+  <link rel="stylesheet" href="css/layout.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/animations.css">
+</head>
+<body>
+
+  <!-- Announcement Bar -->
+  <div class="announcement-bar">
+    شحن مجاني للطلبات بقيمة <span>1,500 ج.م</span> أو أكثر | توصيل سريع لكل محافظات مصر 🇪🇬
+  </div>
+
+  <!-- Sticky Header / Navigation Bar -->
+  <header class="site-header" id="site-header">
+    <div class="container">
+      <div class="navbar-container">
+        
+        <!-- Brand Logo -->
+        <a href="#" class="brand-logo" data-action="navigate-home">
+          <div class="logo-symbol">ش</div>
+          <div class="logo-text-group">
+            <span class="logo-arabic">الشال</span>
+            <span class="logo-english">ALSHAL</span>
+          </div>
+        </a>
+
+        <!-- Main Desktop Navigation -->
+        <nav>
+          <ul class="nav-menu">
+            <li><a href="#" class="nav-link active" data-action="navigate-home">الرئيسية</a></li>
+            <li><a href="#category/footwear" class="nav-link" data-action="filter-category" data-category="footwear">الأحذية</a></li>
+            <li><a href="#category/slippers" class="nav-link" data-action="filter-category" data-category="slippers">الشباشب</a></li>
+            <li><a href="#category/sandals" class="nav-link" data-action="filter-category" data-category="sandals">الصنادل</a></li>
+            <li><a href="#category/women-bags" class="nav-link" data-action="filter-category" data-category="women-bags">شنط حريمي</a></li>
+            <li><a href="#category/school-bags" class="nav-link" data-action="filter-category" data-category="school-bags">شنط مدارس</a></li>
+            <li><a href="#category/travel-bags" class="nav-link" data-action="filter-category" data-category="travel-bags">شنط سفر</a></li>
+            <li><a href="#categories" class="nav-link" data-action="navigate-collections">المجموعات</a></li>
+          </ul>
+        </nav>
+
+        <!-- Right Header Action Icons -->
+        <div class="header-actions">
+          <!-- Live Search Trigger -->
+          <a href="#category/all" class="action-btn" data-action="filter-category" data-category="all" title="البحث في المتجر">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <circle cx="11" cy="11" r="8"></circle>
+              <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+            </svg>
+          </a>
+
+          <!-- Wishlist Trigger -->
+          <button class="action-btn cart-trigger-btn" title="المفضلة" data-action="filter-category" data-category="all">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path>
+            </svg>
+            <span class="action-badge" id="wishlist-badge-count" style="display: none;">0</span>
+          </button>
+
+          <!-- Cart Trigger Drawer Button -->
+          <button class="action-btn cart-trigger-btn" title="حقيبة التسوق">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"></path>
+              <line x1="3" y1="6" x2="21" y2="6"></line>
+              <path d="M16 10a4 4 0 0 1-8 0"></path>
+            </svg>
+            <span class="action-badge" id="cart-badge-count" style="display: none;">0</span>
+          </button>
+
+          <!-- Mobile Navigation Toggle -->
+          <button class="action-btn mobile-menu-toggle" id="mobile-menu-toggle-btn" title="القائمة">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+              <line x1="3" y1="12" x2="21" y2="12"></line>
+              <line x1="3" y1="6" x2="21" y2="6"></line>
+              <line x1="3" y1="18" x2="21" y2="18"></line>
+            </svg>
+          </button>
+        </div>
+
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Drawer Overlay -->
+  <div class="drawer-backdrop" id="drawer-backdrop"></div>
+  <aside class="mobile-nav-drawer" id="mobile-nav-drawer">
+    <div class="drawer-header">
+      <div class="brand-logo">
+        <div class="logo-symbol">ش</div>
+        <div class="logo-text-group">
+          <span class="logo-arabic">الشال</span>
+          <span class="logo-english">ALSHAL</span>
+        </div>
+      </div>
+      <button class="drawer-close" id="mobile-drawer-close-btn">✕</button>
+    </div>
+
+    <ul class="mobile-nav-links">
+      <li><a href="#" class="mobile-nav-link" data-action="navigate-home">الرئيسية</a></li>
+      <li><a href="#category/footwear" class="mobile-nav-link" data-action="filter-category" data-category="footwear">الأحذية والكوتشي</a></li>
+      <li><a href="#category/slippers" class="mobile-nav-link" data-action="filter-category" data-category="slippers">الشباشب</a></li>
+      <li><a href="#category/sandals" class="mobile-nav-link" data-action="filter-category" data-category="sandals">الصنادل</a></li>
+      <li><a href="#category/women-bags" class="mobile-nav-link" data-action="filter-category" data-category="women-bags">شنط حريمي</a></li>
+      <li><a href="#category/school-bags" class="mobile-nav-link" data-action="filter-category" data-category="school-bags">شنط مدارس</a></li>
+      <li><a href="#category/travel-bags" class="mobile-nav-link" data-action="filter-category" data-category="travel-bags">شنط سفر</a></li>
+      <li><a href="#categories" class="mobile-nav-link" data-action="navigate-collections">المجموعات</a></li>
+    </ul>
+
+    <div style="margin-top: auto; padding-top: 24px; border-top: 1px solid var(--color-border);">
+      <p style="font-size: 0.85rem; color: var(--color-text-muted); margin-bottom: 12px">خدمة العملاء:</p>
+      <a href="tel:+201001234567" style="font-family: var(--font-latin); font-weight: 700; font-size: 1.1rem; color: var(--color-primary);">+20 100 123 4567</a>
+    </div>
+  </aside>
+
+  <!-- Dynamic Views Container (SPA) -->
+  <main id="app-views-container">
+    
+    <!-- View 1: Homepage (Intact Approved Design) -->
+    <div id="view-home">
+      <!-- Main Hero Section -->
+      <section class="hero-section">
+        <div class="hero-bg-wrapper">
+          <img src="https://images.unsplash.com/photo-1549298916-b41d501d3772?auto=format&fit=crop&q=80&w=1600" alt="ALSHAL Footwear Campaign" class="hero-bg-image">
+          <div class="hero-overlay"></div>
+        </div>
+
+        <div class="container hero-container">
+          <div class="hero-grid">
+            
+            <div class="hero-content">
+              <div class="hero-badge">
+                <span>✨ التشكيلة الجديدة 2026</span>
+              </div>
+              <h1 class="hero-title">
+                خطوتك.. <span>ستايلك.</span>
+              </h1>
+              <p class="hero-description">
+                اختار ستايلك من تشكيلتنا من الأحذية والشنط المصممة لكل خطوة وكل يوم. خامات ممتازة وراحة استثنائية.
+              </p>
+
+              <div class="hero-cta-group">
+                <a href="#category/all" class="btn btn-primary" data-action="filter-category" data-category="all">
+                  تسوق الآن
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+                    <line x1="19" y1="12" x2="5" y2="12"></line>
+                    <polyline points="12 19 5 12 12 5"></polyline>
+                  </svg>
+                </a>
+                <a href="#categories" class="btn btn-secondary" data-action="navigate-collections">
+                  اكتشف المجموعة
+                </a>
+              </div>
+            </div>
+
+            <div class="hero-visual-card">
+              <div class="floating-preview-card">
+                <span class="preview-tag">الأعلى تقييماً 🔥</span>
+                <h3 class="preview-title">الشال Motion Runner</h3>
+                <p style="font-size: 0.85rem; color: #555; margin-bottom: 12px">كوتشي عالي الأداء بنعل هواء مريح جداً</p>
+                <div style="display: flex; align-items: center; justify-content: space-between;">
+                  <span class="preview-price">2,499 ج.م</span>
+                  <button class="btn btn-sm btn-accent" data-action="open-detail" data-id="alshal-motion-runner">التفاصيل</button>
+                </div>
+              </div>
+            </div>
+
+          </div>
+        </div>
+      </section>
+
+      <!-- Hero Features Ticker Bar -->
+      <div class="hero-ticker-bar">
+        <div class="container">
+          <div class="ticker-flex">
+            <div class="ticker-item">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="1" y="3" width="15" height="13"></rect><polygon points="16 8 20 8 23 11 23 16 16 16 16 8"></polygon><circle cx="5.5" cy="18.5" r="2.5"></circle><circle cx="18.5" cy="18.5" r="2.5"></circle></svg>
+              <span>توصيل سريع لكل محافظات مصر</span>
+            </div>
+            <div class="ticker-item">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path></svg>
+              <span>جودة جلود واختبارات راحة 100%</span>
+            </div>
+            <div class="ticker-item">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="23 4 23 10 17 10"></polyline><path d="M20.49 15a9 9 0 1 1-2.12-9.36L23 10"></path></svg>
+              <span>استبدال واسترجاع سهل وسريع</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Featured Collection Section -->
+      <section class="container" id="featured" style="padding-top: 90px; padding-bottom: 70px;">
+        <div class="section-header reveal">
+          <span class="section-tag">تشكيلة الموسم</span>
+          <h2 class="section-title">أحدث المجموعة</h2>
+          <p class="section-subtitle">اختيارات جديدة لستايلك اليومي.</p>
+        </div>
+
+        <div class="product-grid reveal delay-1" id="featured-products-grid">
+          <!-- Rendered by JS -->
+        </div>
+      </section>
+
+      <!-- Category Showcase Grid Section -->
+      <section class="bg-warm" id="categories" style="padding-top: 90px; padding-bottom: 90px;">
+        <div class="container">
+          <div class="section-header reveal">
+            <span class="section-tag">تسوق حسب القسم</span>
+            <h2 class="section-title">مجموعات الشال</h2>
+            <p class="section-subtitle">تصميمات متنوعة تلبي كافة احتياجاتك اليومية والعملية.</p>
+          </div>
+
+          <div class="category-grid reveal delay-1" id="category-grid-container">
+            <!-- Rendered by JS -->
+          </div>
+        </div>
+      </section>
+
+      <!-- Split Screen Fashion Editorial Section -->
+      <section class="editorial-section">
+        <div class="container">
+          <div class="editorial-grid">
+            
+            <div class="editorial-image-wrapper reveal">
+              <img src="https://images.unsplash.com/photo-1490481651871-ab68de25d43d?auto=format&fit=crop&q=80&w=1200" alt="ALSHAL Brand Philosophy Campaign" class="editorial-image">
+            </div>
+
+            <div class="editorial-content reveal delay-1">
+              <span class="section-tag">فلسفة الشال</span>
+              <h2 class="editorial-headline">أكتر من مجرد منتج.</h2>
+              <p class="editorial-text">
+                في الشال، بنهتم إن كل قطعة تجمع بين الراحة، الجودة والستايل عشان تكون مناسبة ليومك وكل مشاويرك. اختياراتك اليومية تعبر عن شخصيتك، وعشان كده بنصمم بحب واهتمام بأصغر التفاصيل.
+              </p>
+              <a href="#story" class="btn btn-accent">
+                اكتشف الشال
+              </a>
+            </div>
+
+          </div>
+        </div>
+      </section>
+
+      <!-- Best Sellers Grid Section -->
+      <section class="container" id="bestsellers" style="padding-top: 90px; padding-bottom: 90px;">
+        <div class="section-header reveal">
+          <span class="section-tag">الأعلى مبيعاً</span>
+          <h2 class="section-title">الأكثر مبيعًا</h2>
+          <p class="section-subtitle">المنتجات الأكثر طلباً وإشادة من عملائنا في مصر.</p>
+        </div>
+
+        <div class="product-grid reveal delay-1" id="bestsellers-products-grid">
+          <!-- Rendered by JS -->
+        </div>
+      </section>
+
+      <!-- Women's Bags Feature Section -->
+      <section class="bg-warm feature-banner-section" id="womens-bags">
+        <div class="container">
+          <div class="banner-card reveal">
+            <img src="https://images.unsplash.com/photo-1548036328-c9fa89d128fa?auto=format&fit=crop&q=80&w=1200" alt="ALSHAL Women Bags Collection" class="banner-bg-img">
+            <div class="banner-content">
+              <span class="badge badge-gold" style="margin-bottom: 12px;">مجموعة الشنط الحريمي</span>
+              <h2 class="banner-title">شنطتك.. جزء من ستايلك.</h2>
+              <p class="banner-desc">
+                مجموعة فاخرة من حقائب اليد، شنط الكتف، والشنط الكروس المصممة بتفاصيل تبرز أنواثتك وأناقتك في كل مناسبة.
+              </p>
+              <a href="#category/women-bags" class="btn btn-primary" data-action="filter-category" data-category="women-bags">
+                تسوقي الشنط
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- School Bags Feature Section -->
+      <section class="feature-banner-section" id="school-bags" style="background-color: var(--color-bg-light);">
+        <div class="container">
+          <div class="section-header reveal">
+            <span class="section-tag">الموسم الدراسي</span>
+            <h2 class="section-title">جاهز للمدرسة</h2>
+            <p class="section-subtitle">شنط عملية ومريحة بتصميمات تناسب كل يوم دراسي.</p>
+            <a href="#category/school-bags" class="btn btn-outline" style="margin-top: 16px" data-action="filter-category" data-category="school-bags">
+              تسوق شنط المدارس
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <!-- Travel Bags Feature Section -->
+      <section class="editorial-section" id="travel-bags">
+        <div class="container">
+          <div class="editorial-grid">
+            <div class="editorial-content reveal">
+              <span class="section-tag">شنط السفر والرحلات</span>
+              <h2 class="editorial-headline">جاهز للرحلة.</h2>
+              <p class="editorial-text">
+                مساحة أكبر. تنظيم أفضل. تصميم عملي لكل مشوار. شنط سفر مصممة لتحمل الحركة المستمرة وتوفر لك أقصى راحة في التنقل.
+              </p>
+              <a href="#category/travel-bags" class="btn btn-accent" data-action="filter-category" data-category="travel-bags">
+                اكتشف شنط السفر
+              </a>
+            </div>
+            <div class="editorial-image-wrapper reveal delay-1">
+              <img src="https://images.unsplash.com/photo-1544816155-12df9643f363?auto=format&fit=crop&q=80&w=1200" alt="ALSHAL Travel Bags Campaign" class="editorial-image">
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Brand Story Section -->
+      <section class="story-section" id="story">
+        <div class="container">
+          <div class="story-header reveal">
+            <span class="section-tag">عن البراند</span>
+            <h2 class="section-title">ليه الشال؟</h2>
+            <p style="font-size: 1.15rem; color: var(--color-text-muted); line-height: 1.8; margin-top: 16px;">
+              لأننا مؤمنين إن الاختيار الصح بيبدأ من التفاصيل. عشان كده بنجمع بين التصميم العملي، الراحة والستايل في منتجات تناسب حياتك اليومية.
+            </p>
+          </div>
+
+          <div class="story-features-grid reveal delay-1">
+            <div class="story-feature-card">
+              <div class="story-icon-wrapper">
+                <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+              </div>
+              <h3 class="story-feature-title">جودة</h3>
+              <p class="story-feature-desc">اختيارات مصممة للاستخدام اليومي من خامات متينة تعيش معاك.</p>
+            </div>
+            <div class="story-feature-card">
+              <div class="story-icon-wrapper">
+                <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path></svg>
+              </div>
+              <h3 class="story-feature-title">راحة</h3>
+              <p class="story-feature-desc">تفاصيل تهتم براحتك في كل خطوة وحركة طوال اليوم.</p>
+            </div>
+            <div class="story-feature-card">
+              <div class="story-icon-wrapper">
+                <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 16 14"></polyline></svg>
+              </div>
+              <h3 class="story-feature-title">ستايل</h3>
+              <p class="story-feature-desc">تصميمات حديثة تناسب ذوقك وتكمل إطلالتك في كل مكان.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Instagram Social Gallery Section -->
+      <section class="instagram-section">
+        <div class="container">
+          <div class="section-header reveal">
+            <span class="section-tag">انضم لعائلتنا</span>
+            <h2 class="section-title">تابعنا على Instagram</h2>
+            <a href="https://instagram.com" target="_blank" style="font-family: var(--font-latin); font-weight: 700; color: var(--color-accent-hover); font-size: 1.1rem; display: inline-block; margin-top: 4px;">@ALSHAL</a>
+          </div>
+
+          <div class="insta-grid reveal delay-1">
+            <div class="insta-item">
+              <img src="https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?auto=format&fit=crop&q=80&w=600" alt="ALSHAL Look" class="insta-img">
+            </div>
+            <div class="insta-item">
+              <img src="https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&fit=crop&q=80&w=600" alt="ALSHAL Look" class="insta-img">
+            </div>
+            <div class="insta-item">
+              <img src="https://images.unsplash.com/photo-1509631179647-0177331693ae?auto=format&fit=crop&q=80&w=600" alt="ALSHAL Look" class="insta-img">
+            </div>
+            <div class="insta-item">
+              <img src="https://images.unsplash.com/photo-1511556532299-8f662fc26c06?auto=format&fit=crop&q=80&w=600" alt="ALSHAL Look" class="insta-img">
+            </div>
+            <div class="insta-item">
+              <img src="https://images.unsplash.com/photo-1529139574466-a303027c1d8b?auto=format&fit=crop&q=80&w=600" alt="ALSHAL Look" class="insta-img">
+            </div>
+            <div class="insta-item">
+              <img src="https://images.unsplash.com/photo-1492707892479-7bc8d5a4ee93?auto=format&fit=crop&q=80&w=600" alt="ALSHAL Look" class="insta-img">
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Newsletter Section -->
+      <section class="newsletter-section">
+        <div class="container">
+          <div class="newsletter-box reveal">
+            <span class="section-tag" style="color: var(--color-accent-gold);">النشرة البريدية</span>
+            <h2 style="font-size: 2.5rem; font-weight: 900; color: #FFFFFF; margin-bottom: 12px;">خليك أول واحد يعرف.</h2>
+            <p style="font-size: 1.05rem; color: rgba(255, 255, 255, 0.8);">اشترك عشان توصلك أحدث المنتجات والعروض الحصرية.</p>
+
+            <form class="newsletter-form" id="newsletter-form">
+              <input type="email" placeholder="أدخل بريدك الإلكتروني هنا..." class="newsletter-input" required>
+              <button type="submit" class="btn btn-accent">اشترك الآن</button>
+            </form>
+          </div>
+        </div>
+      </section>
+    </div>
+
+    <!-- View 2: Shop Page (Category Filter Engine) -->
+    <div id="view-shop" style="display: none;">
+      <!-- Dynamically Rendered by JS -->
+    </div>
+
+    <!-- View 3: Product Details Page -->
+    <div id="view-product-detail" style="display: none;">
+      <!-- Dynamically Rendered by JS -->
+    </div>
+
+  </main>
+
+  <!-- Footer Section -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        
+        <!-- Brand Signature Column -->
+        <div class="footer-brand">
+          <a href="#" class="brand-logo" data-action="navigate-home">
+            <div class="logo-symbol" style="background: var(--color-accent); color: var(--color-primary)">ش</div>
+            <div class="logo-text-group">
+              <span class="logo-arabic" style="color: #FFFFFF">الشال</span>
+              <span class="logo-english">ALSHAL</span>
+            </div>
+          </a>
+          <div class="footer-tagline">"خطوتك.. ستايلك."</div>
+          <p class="footer-desc">
+            علامة تجارية مصرية متخصصة في تصميم وتوفير أرقى الأحذية والشنط بجودة فائقة وراحة تدوم معك في كل مكان.
+          </p>
+          <div class="social-icons-group">
+            <a href="#" class="social-icon-btn" title="Instagram"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line></svg></a>
+            <a href="#" class="social-icon-btn" title="Facebook"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"></path></svg></a>
+            <a href="#" class="social-icon-btn" title="TikTok"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 12a4 4 0 1 0 4 4V4a5 5 0 0 0 5 5"></path></svg></a>
+          </div>
+        </div>
+
+        <!-- Quick Links Column -->
+        <div>
+          <h4 class="footer-heading">التصفح</h4>
+          <ul class="footer-links">
+            <li><a href="#" data-action="navigate-home">الرئيسية</a></li>
+            <li><a href="#category/footwear" data-action="filter-category" data-category="footwear">الأحذية والكوتشي</a></li>
+            <li><a href="#category/slippers" data-action="filter-category" data-category="slippers">الشباشب</a></li>
+            <li><a href="#category/sandals" data-action="filter-category" data-category="sandals">الصنادل</a></li>
+            <li><a href="#category/women-bags" data-action="filter-category" data-category="women-bags">شنط حريمي</a></li>
+            <li><a href="#category/school-bags" data-action="filter-category" data-category="school-bags">شنط مدارس</a></li>
+            <li><a href="#category/travel-bags" data-action="filter-category" data-category="travel-bags">شنط سفر</a></li>
+          </ul>
+        </div>
+
+        <!-- Customer Care Column -->
+        <div>
+          <h4 class="footer-heading">خدمة العملاء</h4>
+          <ul class="footer-links">
+            <li><a href="#story">من نحن</a></li>
+            <li><a href="#footer">تواصل معنا</a></li>
+            <li><a href="#">سياسة الشحن والتوصيل</a></li>
+            <li><a href="#">سياسة الاسترجاع والاستبدال</a></li>
+            <li><a href="#">سياسة الخصوصية</a></li>
+          </ul>
+        </div>
+
+        <!-- Contact Column -->
+        <div>
+          <h4 class="footer-heading">تواصل معنا</h4>
+          <p style="font-size: 0.9rem; line-height: 1.8; color: rgba(255,255,255,0.7); margin-bottom: 12px;">
+            نحن هنا لمساعدتك دائماً طوال أيام الأسبوع.
+          </p>
+          <div style="display: flex; flex-direction: column; gap: 8px; font-family: var(--font-latin); font-size: 0.95rem;">
+            <div>📱 <strong>الهاتف:</strong> +20 100 123 4567</div>
+            <div>💬 <strong>واتساب:</strong> +20 100 123 4567</div>
+            <div>✉️ <strong>الإيميل:</strong> support@alshalbrand.com</div>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- Bottom Bar -->
+      <div class="footer-bottom">
+        <div>
+          جميع الحقوق محفوظة © 2026 <strong>الشال ALSHAL</strong>. تصميم براند راقي.
+        </div>
+        <div class="payment-badges">
+          <span class="payment-badge">Vodafone Cash</span>
+          <span class="payment-badge">InstaPay</span>
+          <span class="payment-badge">Visa</span>
+          <span class="payment-badge">Mastercard</span>
+          <span class="payment-badge">الدفع عند الاستلام</span>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Quick View Modal -->
+  <div class="modal-backdrop" id="quickview-modal">
+    <div class="modal-card">
+      <button class="modal-close-btn" id="modal-close-btn">✕</button>
+      <div id="modal-quickview-content"></div>
+    </div>
+  </div>
+
+  <!-- Cart Slide-Over Drawer -->
+  <aside class="cart-drawer" id="cart-drawer">
+    <div class="cart-header">
+      <h3 style="font-size: 1.2rem; font-weight: 800; color: var(--color-primary);">حقيبة التسوق 🛍️</h3>
+      <button class="modal-close-btn" id="cart-close-btn">✕</button>
+    </div>
+
+    <!-- Free Shipping Progress -->
+    <div class="free-shipping-progress">
+      <div id="free-shipping-text">باقي <span>1,500 ج.م</span> للحصول على شحن مجاني!</div>
+      <div class="progress-bar-bg">
+        <div class="progress-bar-fill" id="free-shipping-fill" style="width: 0%"></div>
+      </div>
+    </div>
+
+    <!-- Cart Body Container -->
+    <div class="cart-items-body" id="cart-items-container">
+      <!-- Dynamically Rendered by JS -->
+    </div>
+
+    <!-- Cart Footer Summary -->
+    <div class="cart-footer">
+      <div class="cart-subtotal-row">
+        <span>الإجمالي الفرعي:</span>
+        <span id="cart-subtotal-price" style="color: var(--color-primary); font-family: var(--font-latin);">0 ج.م</span>
+      </div>
+      <p style="font-size: 0.8rem; color: var(--color-text-muted); margin-bottom: 16px;">الشحن والضرائب يتم حسابهم عند إتمام الطلب.</p>
+      <button class="btn btn-primary btn-full" onclick="alert('سيتم تفعيل الدفع وإتمام الطلب في المرحلة القادمة 🎉')">
+        متابعة الشراء (الدفع)
+      </button>
+    </div>
+  </aside>
+
+  <!-- Floating Toast Notifications Container -->
+  <div class="toast-container" id="toast-container"></div>
+
+  <!-- JavaScript Modules -->
+  <script type="module" src="js/app.js"></script>
+
+</body>
+</html>
